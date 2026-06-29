@@ -1,0 +1,26 @@
+{
+  "name": "document-recognition",
+  "description": "Drop documents or images, send them to an LLM of your choice, and get structured data back — reviewable and exportable to CSV.",
+  "category": "Productivity",
+  "publisher": {
+    "name": "Powerhouse",
+    "url": "https://www.powerhouse.inc/"
+  },
+  "documentModels": [
+    {
+      "id": "document-recognition/data-extraction",
+      "name": "Data Extraction"
+    }
+  ],
+  "apps": [],
+  "editors": [
+    {
+      "name": "DataExtractionEditor",
+      "id": "data-extraction-editor",
+      "documentTypes": ["document-recognition/data-extraction"]
+    }
+  ],
+  "processors": [],
+  "subgraphs": [],
+  "config": []
+}
